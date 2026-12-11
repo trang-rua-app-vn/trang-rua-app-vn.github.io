@@ -1,0 +1,86 @@
+{
+ "frame": [
+  600,
+  707
+ ],
+ "arm_pivot": [
+  457.07,
+  527.32
+ ],
+ "neck": [
+  331.15,
+  468.31
+ ],
+ "feet": [
+  287.43,
+  674.86
+ ],
+ "items": {
+  "ao_dai": [
+   "tay",
+   "truoc"
+  ],
+  "ao_giap": [
+   "tay",
+   "truoc"
+  ],
+  "ao_the": [
+   "tay",
+   "truoc"
+  ],
+  "balo": [
+   "sau",
+   "truoc"
+  ],
+  "bang_quyet_tam": [
+   "may",
+   "truoc"
+  ],
+  "but_long": [
+   "tay",
+   "canh",
+   "tren"
+  ],
+  "co_viet_nam": [
+   "tay",
+   "canh",
+   "tren"
+  ],
+  "guom_than": [
+   "tay",
+   "canh",
+   "tren"
+  ],
+  "khan_xep": [
+   "may",
+   "truoc"
+  ],
+  "kinh_hoc_ba": [
+   "truoc"
+  ],
+  "kinh_ram": [
+   "truoc"
+  ],
+  "mu_tot_nghiep": [
+   "may",
+   "truoc"
+  ],
+  "mu_trang_nguyen": [
+   "may",
+   "truoc"
+  ],
+  "non_la": [
+   "may",
+   "truoc"
+  ],
+  "vong_sen": [
+   "may",
+   "truoc"
+  ]
+ },
+ "forms_with_back": [
+  "rua_4_doi_bia",
+  "rua_5_rua_than",
+  "rua_6_bang_vang"
+ ]
+}
