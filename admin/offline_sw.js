@@ -18,7 +18,7 @@
 // folder (admin/ beside the tester's app) is left to its own worker.
 'use strict';
 
-const BUILD = '1797065484';
+const BUILD = '1797068874';
 const SHELL = [
 ".last_build_id",
 "assets/AssetManifest.bin",
@@ -199,15 +199,15 @@ const SHELL = [
 "assets/shaders/stretch_effect.frag",
 "favicon.png",
 "flutter.js",
-"flutter_bootstrap.js?v=1797065484",
+"flutter_bootstrap.js?v=1797068874",
 "icons/Icon-192.png",
 "icons/Icon-512.png",
 "icons/Icon-maskable-192.png",
 "icons/Icon-maskable-512.png",
 "index.html",
-"main.dart.js?v=1797065484",
+"main.dart.js?v=1797068874",
 "manifest.json",
-"sound.js?v=1797065484"
+"sound.js?v=1797068874"
 ];
 const NAV_WAIT_MS = 4000;
 const PREFIX = 'turtor-';
