@@ -1,0 +1,39 @@
+{
+ "topic": "toan.tich_phan",
+ "title": "Nguyên hàm và tích phân",
+ "lessons": [
+  {
+   "title": "Bài 11. Nguyên hàm",
+   "blocks": [
+    {
+     "h": 3,
+     "t": "1. Nguyên hàm của một hàm số"
+    },
+    {
+     "h": 4,
+     "t": "1.1. Nguyên hàm là gì?"
+    },
+    {
+     "p": "Hàm số $F(x)$ là một <b>nguyên hàm</b> của $f(x)$ trên $K$ khi $F'(x)=f(x)$ với mọi $x$ thuộc $K$."
+    },
+    {
+     "p": "$$\\int f(x)\\,dx = F(x) + C$$"
+    },
+    {
+     "li": "1. Tra bảng nguyên hàm."
+    },
+    {
+     "li": "2. Cộng hằng số $C$."
+    }
+   ]
+  },
+  {
+   "title": "Bài 12. Tích phân",
+   "blocks": [
+    {
+     "p": "Tích phân của $f$ từ $a$ đến $b$ là $F(b)-F(a)$."
+    }
+   ]
+  }
+ ]
+}
